@@ -104,6 +104,17 @@ Pre-final year **Artificial Intelligence & Data Science** undergraduate with a s
 
 ---
 
+<!-- DEV QUOTE -->
+<div align="center">
+
+### 💬 Dev Quote of the Day
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=tokyonight" alt="Dev Quote" width="80%"/>
+
+</div>
+
+---
+
 <div align="center">
 
 <!-- FOOTER WAVE -->
