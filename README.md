@@ -4,24 +4,12 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&amp;customColorList=6,11,20&amp;height=200&section=header&text=☮DH|VAKAR%20𐌔☮&fontSize=45&fontColor=ffffff&animation=fadeIn" />
 </p>
 
-<!-- CONTACT / SOCIAL ROW -->
-<p align="center">
-  <a href="https://www.linkedin.com/in/dhivakar-ai">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:dhivakarsenthil2005@gmail.com">
-    <img src="https://img.shields.io/badge/Email-dhivakarsenthil2005%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/DHIVAKAR-AI">
-    <img src="https://img.shields.io/badge/GitHub-DHIVAKAR--AI-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Location-Tamil%20Nadu%2C%20India-38bdae?style=flat-square&logo=google-maps&logoColor=white" alt="Location" />
-  &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=dhivakar-ai&color=70a5fd&style=flat-square&label=Profile%20Views" alt="Profile Views"/>
-</p>
+<!-- VIEW COUNT + FOLLOWERS + STARS ROW -->
+ <p align="center">
+    <img src="https://komarev.com/ghpvc/?username=DHIVAKAR-AI&color=008000&style=flat-square&label=Profile+Views" alt="Profile views"/>
+    <img src="https://img.shields.io/github/followers/DHIVAKAR-AI?style=flat-square&color=9C27B0&logo=github&label=Followers" alt="Followers"/>
+    <img src="https://img.shields.io/github/stars/DHIVAKAR-AI?affiliations=OWNER&color=FFD600&style=flat-square&logo=github&label=Stars" alt="Stars"/>
+  </p>
 
 <!-- DYNAMIC SUBTITLE -->
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=800&lines=B.Tech+AI+%26+Data+Science+Undergraduate+%40+MKCE;Machine+Learning+%7C+Deep+Learning+%7C+Analytics;Android+Application+Development+(Java);Embedded+IoT+Systems+%26+Hardware+Integration" alt="Typing Subtitle"/>
