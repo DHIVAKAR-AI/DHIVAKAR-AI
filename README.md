@@ -1,7 +1,7 @@
 <div align="center">
 <!-- HERO BANNER — & replaced with %26 to avoid XML entity error -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&amp;customColorList=6,11,20&amp;height=200&section=header&text=☮DH|VAKAR%20𐌔☮&fontSize=45&fontColor=ffffff&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&amp;customColorList=6,11,20&amp;height=200&section=header&text=DHIVAKAR%20S&fontSize=45&fontColor=ffffff&animation=fadeIn" />
 </p>
 
 <!-- VIEW COUNT + FOLLOWERS + STARS ROW -->
@@ -11,22 +11,28 @@
     <img src="https://img.shields.io/github/stars/DHIVAKAR-AI?affiliations=OWNER&color=FFD600&style=flat-square&logo=github&label=Stars" alt="Stars"/>
   </p>
 
-<!-- DYNAMIC SUBTITLE -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=800&lines=B.Tech+AI+%26+Data+Science+Undergraduate+%40+MKCE;Machine+Learning+%7C+Deep+Learning+%7C+Analytics;Android+Application+Development+(Java);Embedded+IoT+Systems+%26+Hardware+Integration" alt="Typing Subtitle"/>
 
+
+---
+
+ <!-- TYPING HEADER -->
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=700&amp;size=26&amp;duration=3000&amp;pause=1000&amp;color=70A5FD&amp;center=true&amp;vCenter=true&amp;width=820&amp;lines=Hey+there%2C+I%27m+Dhivakar+%F0%9F%91%8B;AI+%26+Data+Science+Undergrad+%40+MKCE;Building+Apps+%7C+Tinkering+with+IoT+%7C+Training+ML;Turning+data+into+decisions+%F0%9F%9A%80;Build+%E2%86%92+Break+%E2%86%92+Learn+%E2%86%92+Repeat+%F0%9F%94%84" alt="Typing SVG"/>
 </div>
+<br clear="right"/>
+
+
+<!-- ABOUT ME — prose bio with animated GIF -->
+<img align="right" width="180" src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif" width="200">
+
+### 👋 About Me
+
+Aspiring AI & Data Science student with strong analytical and problem-solving skills. Passionate about learning new technologies, building impactful solutions, and Eager to apply technical knowledge to solve real-world problems and contribute to organizational growth.
+
+<br clear="right"/>
 
 ---
 
-## 📌 Executive Summary
-
-Pre-final year **Artificial Intelligence & Data Science** undergraduate with a solid foundation in machine learning pipelines, data analytics, Android development, and hardware-integrated IoT solutions. Experienced in developing end-to-end applications—ranging from assistive mobile platforms to wearable sensor systems and analytics dashboards. 
-
-- **Core Technical Focus:** Machine Learning, Deep Learning, Predictive Modeling, Edge IoT, and Mobile Systems.
-- **Industry Experience:** Practical internship background in **Data Analytics** (*Alfido Tech*) and **Web Development** (*Skypark Itech*).
-- **Academic Standing:** Pursuing B.Tech in AI & Data Science at M.Kumarasamy College of Engineering (CGPA: **7.44**).
-
----
 
 ## Technical Stacks
 <div align="center">
