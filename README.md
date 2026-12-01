@@ -92,6 +92,21 @@ Pre-final year **Artificial Intelligence & Data Science** undergraduate with a s
 
 ---
 
+<!-- CONNECT -->
+### 🌐 Let's Connect
+
+<div align="center">
+
+*I'm always open to collaborating on interesting projects, discussing AI/ML innovations, and building impactful real-world applications.*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dhivakar%20AI-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhivakar-ai)
+[![Email](https://img.shields.io/badge/Gmail-dhivakarsenthil2005-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dhivakarsenthil2005@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-_dhivakar__s_-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_dhivakar_s_/)
+
+</div>
+
+---
+
 <!-- DEV QUOTE -->
 <div align="center">
 
