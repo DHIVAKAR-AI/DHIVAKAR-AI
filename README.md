@@ -46,11 +46,9 @@ Pre-final year **Artificial Intelligence & Data Science** undergraduate with a s
   <tr>
     <td width="25%"><b>Programming Languages</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
       <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
       <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL"/>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
     </td>
   </tr>
@@ -77,50 +75,8 @@ Pre-final year **Artificial Intelligence & Data Science** undergraduate with a s
       <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
       <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
       <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
-      <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma"/>
-      <img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white" alt="Photoshop"/>
-    </td>
   </tr>
 </table>
-
----
-
-## 💼 Industry Experience
-
-### 📊 Data Analytics Intern — Alfido Tech
-*Remote &nbsp;|&nbsp; April 2025 – May 2025*
-- Carried out end-to-end data analytics lifecycles comprising data ingestion, data cleaning, transformation, and exploratory data analysis (EDA).
-- Engineered comprehensive Power BI dashboards translating complex datasets into actionable business intelligence.
-- Automated data preparation tasks using Python (Pandas/NumPy) to accelerate insight generation.
-
-### 🌐 Web Development Intern — Skypark Itech
-*Coimbatore, India &nbsp;|&nbsp; July 2025*
-- Built responsive, cross-device front-end modules and web components utilizing HTML5, CSS3, and JavaScript.
-- Collaborated within an engineering team to improve interface ergonomics and applied UI/UX design principles from Figma wireframes.
-- Validated front-end performance, resolved UI inconsistencies, and gained practical experience shipping client-facing code.
-
----
-
-## 🚀 Featured Engineering Projects
-
-| Project | Stack | Overview & Impact |
-|:---|:---|:---|
-| **👁️ Vision2Eye** | Android Studio · Java · Accessibility APIs | An assistive mobile application engineered for visually impaired individuals, providing intuitive voice and gesture-controlled navigation, SOS emergency broadcasting, and accessible utility modules. |
-| **🧠 Hyperactive Behavioural Intelligence Platform** | Arduino · IoT Sensors · Python · Android | A wearable IoT monitoring ecosystem utilizing motion and proximity sensors for real-time telemetry, obstacle detection, and instant caregiver alerts through a connected mobile dashboard. |
-| **🧪 SLIMS — Science Lab Inventory Management** | HTML5 · CSS3 · SQL · Relational Database | A web-based inventory management system designed for institutional laboratory resource tracking, chemical inventory auditing, and regulatory safety compliance logging. |
-
----
-
-## 📜 Certifications & Credentials
-
-| Credential | Issuing Body | Specialization |
-|:---|:---|:---|
-| **Industrial IoT 4.0** | NPTEL | Sensor Interfacing, Edge Automation & Protocols |
-| **Design Thinking** | NPTEL | User-Centric Problem Solving & System Architecture |
-| **Ethical Hacking** | NPTEL | Vulnerability Scanning & Defensive Principles |
-| **Cyber Security** | Novitech | Network Hardening & Information Security |
-| **Information Retrieval** | NPTEL | Search Systems, Indexing & Text Analysis |
-| **Social Networks** | NPTEL | Graph Theory & Complex Network Analysis |
 
 ---
 
