@@ -1,7 +1,8 @@
 <div align="center">
-
-<!-- HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=DHIVAKAR%20S&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Engineer%20%7C%20Software%20%26%20IoT%20Developer&descAlignY=62&descSize=16" width="100%" alt="Dhivakar S Header" />
+<!-- HERO BANNER — & replaced with %26 to avoid XML entity error -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&amp;customColorList=6,11,20&amp;height=200&section=header&text=☮DH|VAKAR%20𐌔☮&fontSize=45&fontColor=ffffff&animation=fadeIn" />
+</p>
 
 <!-- CONTACT / SOCIAL ROW -->
 <p align="center">
