@@ -1,7 +1,7 @@
 <div align="center">
 <!-- HERO BANNER — & replaced with %26 to avoid XML entity error -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&amp;customColorList=6,11,20&amp;height=200&section=header&text=DHIVAKAR%20S&fontSize=45&fontColor=ffffff&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&amp;customColorList=6&amp;height=150&section=header&text=DHIVAKAR%20S&fontSize=45&fontColor=ffffff&animation=fadeIn"width="100%" />
 </p>
 
 <!-- VIEW COUNT + FOLLOWERS + STARS ROW -->
@@ -106,7 +106,7 @@ Aspiring AI & Data Science student with strong analytical and problem-solving sk
 <div align="center">
 
 <!-- FOOTER WAVE -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" alt="Footer Wave"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6&height=100&section=footer" width="100%" alt="Footer Wave"/>
 
 <sub>© Dhivakar S • Professional Portfolio & GitHub Profile</sub>
 
