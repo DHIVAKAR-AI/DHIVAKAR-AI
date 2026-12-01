@@ -1,7 +1,7 @@
 <div align="center">
 <!-- HERO BANNER — & replaced with %26 to avoid XML entity error -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&amp;customColorList=6&amp;height=150&section=header&text=DHIVAKAR%20S&fontSize=45&fontColor=ffffff&animation=fadeIn"width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&amp;customColorList=6&amp;height=200&section=header&text=DHIVAKAR%20S&fontSize=45&fontColor=ffffff&animation=fadeIn"width="100%" />
 </p>
 
 <!-- VIEW COUNT + FOLLOWERS + STARS ROW -->
@@ -42,12 +42,6 @@ Aspiring AI & Data Science student with strong analytical and problem-solving sk
 
 ---
 
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation"/>
-</div>
-
----
-
 ## Education
 
 <div align="center">
@@ -55,10 +49,15 @@ Aspiring AI & Data Science student with strong analytical and problem-solving sk
 | 🎓 Degree | 🏛️ Institution | 📅 Year | 📈 Score |
 |:---------|:--------------|:-------:|:-------:|
 | B.Tech — AI & Data Science | M.Kumarasamy College of Engineering, Karur | 2023–2027 | **CGPA 7.42** |
-| HSC — Secondary Education | Green Garden Matric Hr. Sec. School, Erode | 2021–2023 | **74.6 %** |
+| HSC — Secondary Education | Green Garden Matric Hr. Sec. School, Erode | 2021–2023 | **74.83 %** |
 
 </div>
 
+---
+
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation"/>
+</div>
 
 ---
 
@@ -66,9 +65,9 @@ Aspiring AI & Data Science student with strong analytical and problem-solving sk
 
 <div align="center">
   <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=DHIVAKAR-AI&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9" alt="GitHub Stats" height="165"/>
-    &nbsp;
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DHIVAKAR-AI&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9" alt="Top Languages" height="165"/>
+    <!-- Row 1: 3 equal columns -->
+<img width="32%" src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=DHIVAKAR-AI&theme=dark&cache_seconds=60" />
+<img width="32%" src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DHIVAKAR-AI&theme=dark&cache_seconds=60" />
   </p>
 </div>
 
@@ -94,14 +93,11 @@ Aspiring AI & Data Science student with strong analytical and problem-solving sk
 
 ### 💬 Dev Quote of the Day
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;theme=tokyonight" alt="Dev Quote" width="80%"/>
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;height=100&theme=tokyonight" alt="Dev Quote" width="60%"/>
 
 </div>
 
----
-
 <div align="center">
-
 <!-- FOOTER WAVE -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6&height=100&section=footer" width="100%" alt="Footer Wave"/>
 
