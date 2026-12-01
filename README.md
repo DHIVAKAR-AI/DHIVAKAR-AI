@@ -28,52 +28,31 @@ Pre-final year **Artificial Intelligence & Data Science** undergraduate with a s
 
 ---
 
-## 🛠️ Technical Competencies
+## Technical Stacks
+<div align="center">
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,mysql,git,github,vscode,androidstudio,arduino" />
+</p>
 
-<table>
-  <tr>
-    <td width="25%"><b>Programming Languages</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL"/>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>AI, ML & Analytics</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-      <img src="https://img.shields.io/badge/Machine%20Learning-3776AB?style=flat-square&logo=scikitlearn&logoColor=white" alt="Machine Learning"/>
-      <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
-      <img src="https://img.shields.io/badge/Data%20Analytics-43853D?style=flat-square&logo=pandas&logoColor=white" alt="Data Analytics"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Software & Embedded Systems</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white" alt="Android Studio"/>
-      <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino"/>
-      <img src="https://img.shields.io/badge/IoT%20Systems-00C853?style=flat-square&logo=internetofthings&logoColor=white" alt="IoT Systems"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Tools & Platforms</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-      <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
-  </tr>
-</table>
+---
+
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation"/>
+</div>
 
 ---
 
 ## 🎓 Education
 
-| Degree / Certification | Institution | Year | Evaluation |
-|:---|:---|:---:|:---:|
-| **B.Tech in Artificial Intelligence & Data Science** | M.Kumarasamy College of Engineering, Karur | 2023 – 2027 | **CGPA: 7.44** |
-| **Higher Secondary Certificate (HSC — 12th)** | Green Garden Matric Hr. Sec. School, Erode | 2021 – 2023 | **74.83 %** |
+<div align="center">
+
+| 🎓 Degree | 🏛️ Institution | 📅 Year | 📈 Score |
+|:---------|:--------------|:-------:|:-------:|
+| B.Tech — AI & Data Science | M.Kumarasamy College of Engineering, Karur | 2023–2027 | **CGPA 7.42** |
+| HSC — Secondary Education | Green Garden Matric Hr. Sec. School, Erode | 2021–2023 | **74.6 %** |
+
+</div>
+
 
 ---
 
