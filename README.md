@@ -66,8 +66,8 @@ Aspiring AI & Data Science student with strong analytical and problem-solving sk
 <div align="center">
   <p align="center">
     <!-- Row 1: 3 equal columns -->
-<img width="32%" src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=DHIVAKAR-AI&theme=dark&cache_seconds=60" />
-<img width="32%" src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DHIVAKAR-AI&theme=dark&cache_seconds=60" />
+<img width="25%" src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=DHIVAKAR-AI&theme=dark&cache_seconds=10" />
+<img width="25%" src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DHIVAKAR-AI&theme=dark&cache_seconds=10" />
   </p>
 </div>
 
