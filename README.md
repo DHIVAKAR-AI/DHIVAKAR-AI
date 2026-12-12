@@ -33,6 +33,21 @@ Aspiring AI & Data Science student with strong analytical and problem-solving sk
 
 ---
 
+
+## Technical Stacks
+
+<div align="center">
+  <p>
+    <img src="https://skillicons.dev/icons?i=java,python,js,html,css,react,nodejs,spring,fastapi" alt="Languages and Frameworks" />
+  </p>
+  <p>
+    <img src="https://skillicons.dev/icons?i=mysql,sqlite,firebase,git,github,vscode,idea,androidstudio,arduino" alt="Databases and Tools" />
+  </p>
+</div>
+
+
+---
+
 ## Education
 
 <div align="center">
