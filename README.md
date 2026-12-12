@@ -1,7 +1,7 @@
 <div align="center">
 <!-- HERO BANNER — & replaced with %26 to avoid XML entity error -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&amp;customColorList=6&amp;height=200&section=header&text=DHIVAKAR%20S&fontSize=45&fontColor=ffffff&animation=fadeIn"width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&amp;customColorList=6&amp;height=150&section=header&text=DHIVAKAR%20S&fontSize=45&fontColor=ffffff&animation=fadeIn"width="100%" />
 </p>
 
 <!-- VIEW COUNT + FOLLOWERS + STARS ROW -->
