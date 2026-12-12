@@ -88,12 +88,12 @@ Aspiring AI & Data Science student with strong analytical and problem-solving sk
 
 ---
 
-<!-- DEV QUOTE -->
+<!-- DEV JOKE -->
 <div align="center">
 
-### 💬 Dev Quote of the Day
+### 😂 Random Dev Joke
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&amp;height=100&theme=tokyonight" alt="Dev Quote" width="60%"/>
+<img src="https://readme-jokes.vercel.app/api?theme=tokyonight" alt="Random Dev Joke" />
 
 </div>
 
