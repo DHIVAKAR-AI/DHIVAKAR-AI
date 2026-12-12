@@ -61,12 +61,6 @@ Aspiring AI & Data Science student with strong analytical and problem-solving sk
 
 ---
 
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation"/>
-</div>
-
----
-
 ## GitHub Analytics
 
 <div align="center">
