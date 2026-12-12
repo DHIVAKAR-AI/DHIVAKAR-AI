@@ -38,10 +38,10 @@ Aspiring AI & Data Science student with strong analytical and problem-solving sk
 
 <div align="center">
   <p>
-    <img src="https://skillicons.dev/icons?i=java,python,js,kotlin,html,css,mysql,firebase,sqlite,react,nodejs,express,nextjs,fastapi," />
+    <img src="https://skillicons.dev/icons?i=java,python,js,html,css,react,nodejs,spring,fastapi" alt="Languages and Frameworks" />
   </p>
   <p>
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,androidstudio,firebase,arduino sqlite,spring,react,nodejs,express,n" />
+    <img src="https://skillicons.dev/icons?i=mysql,sqlite,firebase,git,github,vscode,idea,androidstudio,arduino" alt="Databases and Tools" />
   </p>
 </div>
 
