@@ -4,13 +4,18 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&amp;customColorList=6&amp;height=150&section=header&text=DHIVAKAR%20S&fontSize=45&fontColor=ffffff&animation=fadeIn"width="100%" />
 </p>
 
-<!-- VIEW COUNT + FOLLOWERS + STARS ROW -->
- <p align="center">
-    <img src="https://komarev.com/ghpvc/?username=DHIVAKAR-AI&color=008000&style=flat-square&label=Profile+Views" alt="Profile views"/>
-    <img src="https://img.shields.io/github/followers/DHIVAKAR-AI?style=flat-square&color=9C27B0&logo=github&label=Followers" alt="Followers"/>
-    <img src="https://img.shields.io/github/stars/DHIVAKAR-AI?affiliations=OWNER&color=FFD600&style=flat-square&logo=github&label=Stars" alt="Stars"/>
-  </p>
-
+<!-- VIEW COUNT + FOLLOWERS + STARS + PORTFOLIO + RESUME ROW -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=DHIVAKAR-AI&color=008000&style=flat-square&label=Profile+Views" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/DHIVAKAR-AI?style=flat-square&color=9C27B0&logo=github&label=Followers" alt="Followers"/>
+  <img src="https://img.shields.io/github/stars/DHIVAKAR-AI?affiliations=OWNER&color=FFD600&style=flat-square&logo=github&label=Stars" alt="Stars"/>
+  <a href="YOUR_PORTFOLIO_URL" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-00ACC1?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="YOUR_RESUME_URL" target="_blank">
+    <img src="https://img.shields.io/badge/Resume-View-FF5722?style=flat-square&logo=readdotcv&logoColor=white" alt="Resume"/>
+  </a>
+</p>
 
 
 ---
